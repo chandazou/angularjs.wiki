@@ -1,4 +1,4 @@
-1.javascript
+# 1.javascript
 session 中存值的格式转换
 转换格式
 JSON.stringify(); // 存
